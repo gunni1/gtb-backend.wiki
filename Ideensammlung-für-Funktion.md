@@ -9,3 +9,7 @@
   - Beschleunigungssensor für Wiederholungserkennung (Umsetzbarkeit?)
   - RFID + Minimale Elektronik für die Ermittlung wieviel Gewicht aufgelegt ist
     - Klebe-Tags für Scheiben?
+
+# Elektronisches Fahrtenbuch ++
+* ID-Tags an Boot (und ggf. Skulls)
+* In der Bootshalle wird auf einem Bildschirm angezeigt, wenn ein Boot die Bootshalle verlässt. Der Ausfahrende kann dann seinen Namen hinterlassen und beim zurückbringen die Kilometer eintragen und ggf. Schäden melden.
